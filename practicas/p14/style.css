@@ -158,3 +158,17 @@ a {
 body {
     margin: 0;
 }
+
+#intro {
+    margin-top: 2em;
+    margin-bottom: 1em;
+}
+#intro h1 {
+    margin-bottom: 0;
+}
+#intro h2 {
+    margin-top: -10px;
+}
+#intro p {
+    margin: 1em;
+}
