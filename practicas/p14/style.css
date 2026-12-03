@@ -142,3 +142,7 @@ p#copyright {
     border-left: 3px solid;
     padding-left: 1em;
 }
+
+a {
+    text-decoration: none;
+}
