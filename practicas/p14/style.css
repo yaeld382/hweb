@@ -154,3 +154,7 @@ a {
 a {
     padding-bottom: 0.1em;
 }
+
+body {
+    margin: 0;
+}
