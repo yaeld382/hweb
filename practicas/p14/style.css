@@ -132,3 +132,7 @@ p#copyright {
 #products {
     border: 3px double #FFBC53;
 }
+
+#testimonials {
+    border-radius: 20px;
+}
