@@ -1,32 +1,38 @@
 body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
+    margin: 0;                                  /* Ej. 3.1 */
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
-    background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
-    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
-    background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -o-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -ms-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
+    background: -moz-linear-gradient(top,  #3F72AF 0%, #DBE2EF 2%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#3F72AF),color-stop(2%,#DBE2EF));
+    background: -webkit-linear-gradient(top,  #3F72AF 0%,#DBE2EF 2%);
+    background: -o-linear-gradient(top,  #3F72AF 0%,#DBE2EF 2%);
+    background: -ms-linear-gradient(top,  #3F72AF 0%,#DBE2EF 2%);
+    background: linear-gradient(top,  #3F72AF 0%,#DBE2EF 2%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#3F72AF', endColorstr='#DBE2EF',GradientType=0 );
     background-repeat: repeat-x;
-    background-color: #fdf9bd; /* Navegadores antiguos */
+    background-color: #DBE2EF; /* Navegadores antiguos */
 }
 
 
 /* estilos de enlace */
+a {
+    text-decoration: none;                      /* Ej. 2.4 */
+    border-bottom: 1px dotted;                  /* Ej. 2.5 */
+    padding-bottom: 0.1em;                      /* Ej. 2.6 */
+}
 a:link {
-    color: #C00;
+    color: #3F72AF;
 }
 a:visited {
-    color: #921A66;
+    color: #112D4C;
 }
 a:focus {
-    color: #921A66;
+    color: #112D4C;
 }
 a:hover {
-    color: #921A66;
+    color: #112D4C;
 }
 a:active {
     color:#F00;
@@ -35,21 +41,28 @@ a:active {
 /* estilos para la sección de introducción */
 #intro {
     text-align: center;
+    margin-top: 2em;                            /* Ej. 3.2 */
+    margin-bottom: 1em;
+}
+#intro h1 {
+    margin-bottom: 0;                           /* Ej. 3.2 */
 }
 #intro h2 {
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
-    color: #f26521;
+    color: #3F72AF;
+    margin-top: -10px;                          /* Ej. 3.2 */
 }
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
     font-style: italic;
+    margin: 1em;                                /* Ej. 3.2 */
 }
 
 /* estilos para la navegación */
 #nav {
-    background-color: #751c54;
+    background-color: #112D4C;
 }
 #nav ul {
     list-style:none;
@@ -65,10 +78,10 @@ a:active {
     color: #fff;
 }
 #nav ul a:focus {
-    color:#FC6
+    color:#DBE2EF
 }
 #nav ul a:hover {
-    color: #fc6;
+    color: #DBE2EF;
 }
 #nav ul a:active {
     color:#F00;
@@ -79,32 +92,43 @@ a:active {
 #products {
     background-color: #FFF;
     line-height: 1.5em;
+    padding: 1em;                               /* Ej. 1.1 */
+    border: 3px double #3F72AF;                 /* Ej. 2.1 (original: #FFBC53) */
+    margin: 1em;                                /* Ej. 3.3 */
 }
 #products h2 {
     font-size: 1.2em;
-    color: #ac267b;
+    color: #112D4C;
     text-align: center;
     text-transform: uppercase;
 }
 #products h3 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #3F72AF;
+    border-top: 1px solid;                      /* Ej. 2.3 (usa el color del texto) */
+    border-left: 3px solid;                     /* Ej. 2.3 */
+    padding-left: 1em;                          /* Ej. 2.3 */
+    margin-top: 2.5em;                          /* Ej. 3.4 */
 }
 
 /* estilos para el cuadro de testimonios */
 
 #testimonials {
-    background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
+    background: #3F72AF url(images/ex-circle-corner.gif) no-repeat left top;
     font-size: .875em;
     line-height: 1.5;
-    color: #633;
+    color: #F9F7F7;
+    padding: 1em;                               /* Ej. 1.2: atajo primero... */
+    padding-left: 55px;                         /* Ej. 1.2: ...y luego anula solo la izquierda */
+    border-radius: 20px;                        /* Ej. 2.2 */
+    margin: 1em 10%;                            /* Ej. 3.5 */
 }
 
 #testimonials h2 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #DBE2EF;
     letter-spacing: 3px;
 }
 
@@ -112,75 +136,11 @@ a:active {
 /* estilos varios */
 
 em { 
-    color: #F26521;
+    color: #3F72AF;
 }
 
 p#copyright {
-    color:#663333; 
+    color:#112D4C; 
     font-size: .8em;
     text-align: center;
-}
-#products {
-    padding: 1em;
-}
-
-#testimonials {
-    padding: 1em;
-    padding-left: 55px;
-}
-
-#products {
-    border: 3px double #FFBC53;
-}
-
-#testimonials {
-    border-radius: 20px;
-}
-
-#products h3 {
-    border-top: 1px solid;
-    border-left: 3px solid;
-    padding-left: 1em;
-}
-
-a {
-    text-decoration: none;
-}
-
-a {
-    border-bottom: 1px dotted;
-}
-
-a {
-    padding-bottom: 0.1em;
-}
-
-body {
-    margin: 0;
-}
-
-#intro {
-    margin-top: 2em;
-    margin-bottom: 1em;
-}
-#intro h1 {
-    margin-bottom: 0;
-}
-#intro h2 {
-    margin-top: -10px;
-}
-#intro p {
-    margin: 1em;
-}
-
-#products {
-    margin: 1em;
-}
-
-#products h3 {
-    margin-top: 2.5em;
-}
-
-#testimonials {
-    margin: 1em 10%;
 }
