@@ -136,3 +136,9 @@ p#copyright {
 #testimonials {
     border-radius: 20px;
 }
+
+#products h3 {
+    border-top: 1px solid;
+    border-left: 3px solid;
+    padding-left: 1em;
+}
