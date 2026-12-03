@@ -150,3 +150,7 @@ a {
 a {
     border-bottom: 1px dotted;
 }
+
+a {
+    padding-bottom: 0.1em;
+}
