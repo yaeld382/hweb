@@ -176,3 +176,7 @@ body {
 #products {
     margin: 1em;
 }
+
+#products h3 {
+    margin-top: 2.5em;
+}
