@@ -128,3 +128,7 @@ p#copyright {
     padding: 1em;
     padding-left: 55px;
 }
+
+#products {
+    border: 3px double #FFBC53;
+}
